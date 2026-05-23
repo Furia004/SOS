@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 001b0639be33d99439c85189575f283e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6671960991819200053
+    second: WOWOWOWOWOW_0
+  - first:
+      213: -1900434095785534221
+    second: WOWOWOWOWOW_1
+  - first:
+      213: 4517246299746513119
+    second: WOWOWOWOWOW_2
+  - first:
+      213: 3731354009528915292
+    second: WOWOWOWOWOW_3
+  - first:
+      213: 4560406899586260169
+    second: WOWOWOWOWOW_4
+  - first:
+      213: -6188970440100221675
+    second: WOWOWOWOWOW_5
+  - first:
+      213: 4138059768668617246
+    second: WOWOWOWOWOW_6
+  - first:
+      213: -2827196590560550046
+    second: WOWOWOWOWOW_7
+  - first:
+      213: 2670616697163773107
+    second: WOWOWOWOWOW_8
+  - first:
+      213: 8152078739938164463
+    second: WOWOWOWOWOW_9
+  - first:
+      213: -5898940708536618102
+    second: WOWOWOWOWOW_10
+  - first:
+      213: -6602399127932298531
+    second: WOWOWOWOWOW_11
+  - first:
+      213: -5202608049919973330
+    second: WOWOWOWOWOW_12
+  - first:
+      213: 7563612470133688184
+    second: WOWOWOWOWOW_13
+  - first:
+      213: -5741160312841159088
+    second: WOWOWOWOWOW_14
+  - first:
+      213: 4423623729540682868
+    second: WOWOWOWOWOW_15
+  - first:
+      213: -7312169276677844165
+    second: WOWOWOWOWOW_16
+  - first:
+      213: 8386868199385133541
+    second: WOWOWOWOWOW_17
+  - first:
+      213: 3398975739031961747
+    second: WOWOWOWOWOW_18
+  - first:
+      213: 1764513182857898765
+    second: WOWOWOWOWOW_19
+  - first:
+      213: -8581538866281201876
+    second: WOWOWOWOWOW_20
+  - first:
+      213: 3922437661928482040
+    second: WOWOWOWOWOW_21
+  - first:
+      213: 2974026844529338083
+    second: WOWOWOWOWOW_22
+  - first:
+      213: -6704419799539426943
+    second: WOWOWOWOWOW_23
+  - first:
+      213: 8991605107715297166
+    second: WOWOWOWOWOW_24
+  - first:
+      213: -7951920279088222026
+    second: WOWOWOWOWOW_25
+  - first:
+      213: 3816990720868944778
+    second: WOWOWOWOWOW_26
+  - first:
+      213: 5270905981764912185
+    second: WOWOWOWOWOW_27
+  - first:
+      213: 2410685687261543368
+    second: WOWOWOWOWOW_28
+  - first:
+      213: -4823953154794268779
+    second: WOWOWOWOWOW_29
+  - first:
+      213: -3641251811746190330
+    second: WOWOWOWOWOW_30
+  - first:
+      213: -9098101914788919301
+    second: WOWOWOWOWOW_31
+  - first:
+      213: 6728698984512305083
+    second: WOWOWOWOWOW_32
+  - first:
+      213: 4943168003699949179
+    second: WOWOWOWOWOW_33
+  - first:
+      213: 6208097041132957357
+    second: WOWOWOWOWOW_34
+  - first:
+      213: 415175656971965792
+    second: WOWOWOWOWOW_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_0
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc98a57d3de6863a0800000000000000
+      internalID: -6671960991819200053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_1
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc99a1424d40a5e0800000000000000
+      internalID: -1900434095785534221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_2
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0b653839b70be30800000000000000
+      internalID: 4517246299746513119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_3
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55533db3be68c330800000000000000
+      internalID: 3731354009528915292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_4
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc5411c9e1d94f30800000000000000
+      internalID: 4560406899586260169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3039
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dee60ec2c5c1aa0800000000000000
+      internalID: -6188970440100221675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_6
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 3039
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1af3da6f675d6930800000000000000
+      internalID: 4138059768668617246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_7
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 3679
+        width: 802
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26361751ea7c3c8d0800000000000000
+      internalID: -2827196590560550046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_8
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 3039
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b47cad8cbfef0520800000000000000
+      internalID: 2670616697163773107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_9
+      rect:
+        serializedVersion: 2
+        x: 4199
+        y: 3779
+        width: 402
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee37032c60022170800000000000000
+      internalID: 8152078739938164463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_10
+      rect:
+        serializedVersion: 2
+        x: 4099
+        y: 3699
+        width: 602
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a837594fda0c22ea0800000000000000
+      internalID: -5898940708536618102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_11
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 3619
+        width: 802
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda1f3269f09f54a0800000000000000
+      internalID: -6602399127932298531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_12
+      rect:
+        serializedVersion: 2
+        x: 4159
+        y: 3359
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28aeee0b8f9cc7b0800000000000000
+      internalID: -5202608049919973330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_13
+      rect:
+        serializedVersion: 2
+        x: 4479
+        y: 3359
+        width: 162
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8778805c77957f860800000000000000
+      internalID: 7563612470133688184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_14
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 3039
+        width: 162
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e388a0d1d4350b0800000000000000
+      internalID: -5741160312841159088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_15
+      rect:
+        serializedVersion: 2
+        x: 4319
+        y: 3039
+        width: 162
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474d24b385ed36d30800000000000000
+      internalID: 4423623729540682868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_16
+      rect:
+        serializedVersion: 2
+        x: 4639
+        y: 3039
+        width: 162
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33971ec8c4f58a90800000000000000
+      internalID: -7312169276677844165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1fe5a1134246470800000000000000
+      internalID: 8386868199385133541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_18
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390cb251d669b2f20800000000000000
+      internalID: 3398975739031961747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_19
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b2db9146fcc7810800000000000000
+      internalID: 1764513182857898765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_20
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fb9193edf38e880800000000000000
+      internalID: -8581538866281201876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_21
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f46cd4854c4f6630800000000000000
+      internalID: 3922437661928482040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_22
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1119
+        width: 92
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6a5a478add54920800000000000000
+      internalID: 2974026844529338083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_23
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1119
+        width: 182
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1895b5fb6bd15f2a0800000000000000
+      internalID: -6704419799539426943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_24
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1119
+        width: 302
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f45f5b43998cc70800000000000000
+      internalID: 8991605107715297166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_25
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1119
+        width: 342
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0b8b223aa15a190800000000000000
+      internalID: -7951920279088222026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_26
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1119
+        width: 162
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b0b5c56dca8f430800000000000000
+      internalID: 3816990720868944778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_27
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 1199
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934449f5015062940800000000000000
+      internalID: 5270905981764912185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_28
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 1199
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbb7563cd9747120800000000000000
+      internalID: 2410685687261543368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_29
+      rect:
+        serializedVersion: 2
+        x: 4079
+        y: 1199
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597dc530a20ed0db0800000000000000
+      internalID: -4823953154794268779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_30
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 109
+        width: 732
+        height: 712
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cee17f4cca77dc0800000000000000
+      internalID: -3641251811746190330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_31
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 569
+        width: 462
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf784b6238c0db180800000000000000
+      internalID: -9098101914788919301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_32
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 159
+        width: 162
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb733648314216d50800000000000000
+      internalID: 6728698984512305083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_33
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 239
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ebc9dfb19a99440800000000000000
+      internalID: 4943168003699949179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_34
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 239
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae22e3fd57972650800000000000000
+      internalID: 6208097041132957357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WOWOWOWOWOW_35
+      rect:
+        serializedVersion: 2
+        x: 4079
+        y: 239
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06514317f0003c500800000000000000
+      internalID: 415175656971965792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WOWOWOWOWOW_0: -6671960991819200053
+      WOWOWOWOWOW_1: -1900434095785534221
+      WOWOWOWOWOW_10: -5898940708536618102
+      WOWOWOWOWOW_11: -6602399127932298531
+      WOWOWOWOWOW_12: -5202608049919973330
+      WOWOWOWOWOW_13: 7563612470133688184
+      WOWOWOWOWOW_14: -5741160312841159088
+      WOWOWOWOWOW_15: 4423623729540682868
+      WOWOWOWOWOW_16: -7312169276677844165
+      WOWOWOWOWOW_17: 8386868199385133541
+      WOWOWOWOWOW_18: 3398975739031961747
+      WOWOWOWOWOW_19: 1764513182857898765
+      WOWOWOWOWOW_2: 4517246299746513119
+      WOWOWOWOWOW_20: -8581538866281201876
+      WOWOWOWOWOW_21: 3922437661928482040
+      WOWOWOWOWOW_22: 2974026844529338083
+      WOWOWOWOWOW_23: -6704419799539426943
+      WOWOWOWOWOW_24: 8991605107715297166
+      WOWOWOWOWOW_25: -7951920279088222026
+      WOWOWOWOWOW_26: 3816990720868944778
+      WOWOWOWOWOW_27: 5270905981764912185
+      WOWOWOWOWOW_28: 2410685687261543368
+      WOWOWOWOWOW_29: -4823953154794268779
+      WOWOWOWOWOW_3: 3731354009528915292
+      WOWOWOWOWOW_30: -3641251811746190330
+      WOWOWOWOWOW_31: -9098101914788919301
+      WOWOWOWOWOW_32: 6728698984512305083
+      WOWOWOWOWOW_33: 4943168003699949179
+      WOWOWOWOWOW_34: 6208097041132957357
+      WOWOWOWOWOW_35: 415175656971965792
+      WOWOWOWOWOW_4: 4560406899586260169
+      WOWOWOWOWOW_5: -6188970440100221675
+      WOWOWOWOWOW_6: 4138059768668617246
+      WOWOWOWOWOW_7: -2827196590560550046
+      WOWOWOWOWOW_8: 2670616697163773107
+      WOWOWOWOWOW_9: 8152078739938164463
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

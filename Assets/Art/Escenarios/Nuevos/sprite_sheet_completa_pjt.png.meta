@@ -1,0 +1,373 @@
+fileFormatVersion: 2
+guid: c18b66e1d5795ab48b694984a1d531e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2440737659310248387
+    second: sprite_sheet_completa_pjt_0
+  - first:
+      213: 861203849845318625
+    second: sprite_sheet_completa_pjt_1
+  - first:
+      213: 635803382542844836
+    second: sprite_sheet_completa_pjt_2
+  - first:
+      213: 1609577423796629195
+    second: sprite_sheet_completa_pjt_3
+  - first:
+      213: -1169399042389443635
+    second: sprite_sheet_completa_pjt_4
+  - first:
+      213: -257316616951359736
+    second: sprite_sheet_completa_pjt_5
+  - first:
+      213: 7036702785745286970
+    second: sprite_sheet_completa_pjt_6
+  - first:
+      213: -4425440296987549495
+    second: sprite_sheet_completa_pjt_7
+  - first:
+      213: -9154277965817917717
+    second: sprite_sheet_completa_pjt_8
+  - first:
+      213: -5443148911957143487
+    second: sprite_sheet_completa_pjt_9
+  - first:
+      213: 671193382495150231
+    second: sprite_sheet_completa_pjt_10
+  - first:
+      213: 3592738786027182675
+    second: sprite_sheet_completa_pjt_11
+  - first:
+      213: 4629667030606514912
+    second: sprite_sheet_completa_pjt_12
+  - first:
+      213: -6951369619673204591
+    second: sprite_sheet_completa_pjt_13
+  - first:
+      213: -1006538758789462270
+    second: sprite_sheet_completa_pjt_14
+  - first:
+      213: -2036328428892937042
+    second: sprite_sheet_completa_pjt_15
+  - first:
+      213: -7963532538105116990
+    second: sprite_sheet_completa_pjt_16
+  - first:
+      213: -7013458713333178378
+    second: sprite_sheet_completa_pjt_17
+  - first:
+      213: 7491606129690145091
+    second: sprite_sheet_completa_pjt_18
+  - first:
+      213: -4903051328156591519
+    second: sprite_sheet_completa_pjt_19
+  - first:
+      213: 8428854841732512032
+    second: sprite_sheet_completa_pjt_20
+  - first:
+      213: 5394699364986713417
+    second: sprite_sheet_completa_pjt_21
+  - first:
+      213: 785570509789831542
+    second: sprite_sheet_completa_pjt_22
+  - first:
+      213: 3751529422266026162
+    second: sprite_sheet_completa_pjt_23
+  - first:
+      213: -2671972216782945863
+    second: sprite_sheet_completa_pjt_24
+  - first:
+      213: -6179619336928379777
+    second: sprite_sheet_completa_pjt_25
+  - first:
+      213: -305530584990180526
+    second: sprite_sheet_completa_pjt_26
+  - first:
+      213: -2496005915061553661
+    second: sprite_sheet_completa_pjt_27
+  - first:
+      213: -5253417129049297555
+    second: sprite_sheet_completa_pjt_28
+  - first:
+      213: -6980624118417879930
+    second: sprite_sheet_completa_pjt_29
+  - first:
+      213: 3240958520618160891
+    second: sprite_sheet_completa_pjt_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sprite_sheet_completa_pjt_20
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 0
+        width: 386
+        height: 614
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0293cc012de49f470800000000000000
+      internalID: 8428854841732512032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_sheet_completa_pjt_22
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 0
+        width: 519
+        height: 591
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671ab0e6738e6ea00800000000000000
+      internalID: 785570509789831542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_sheet_completa_pjt_25
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 402
+        height: 521
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cbf3f34f49d3aa0800000000000000
+      internalID: -6179619336928379777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_sheet_completa_pjt_26
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 0
+        width: 636
+        height: 604
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b94ad3d8982cbf0800000000000000
+      internalID: -305530584990180526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_sheet_completa_pjt_27
+      rect:
+        serializedVersion: 2
+        x: 3269
+        y: 0
+        width: 710
+        height: 530
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3067b7b38d76c5dd0800000000000000
+      internalID: -2496005915061553661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_sheet_completa_pjt_29
+      rect:
+        serializedVersion: 2
+        x: 4079
+        y: 0
+        width: 556
+        height: 520
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c8d276957df1f90800000000000000
+      internalID: -6980624118417879930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: abc461436aed5364da87c4e068b30ee7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sprite_sheet_completa_pjt_0: -2440737659310248387
+      sprite_sheet_completa_pjt_1: 861203849845318625
+      sprite_sheet_completa_pjt_10: 671193382495150231
+      sprite_sheet_completa_pjt_11: 3592738786027182675
+      sprite_sheet_completa_pjt_12: 4629667030606514912
+      sprite_sheet_completa_pjt_13: -6951369619673204591
+      sprite_sheet_completa_pjt_14: -1006538758789462270
+      sprite_sheet_completa_pjt_15: -2036328428892937042
+      sprite_sheet_completa_pjt_16: -7963532538105116990
+      sprite_sheet_completa_pjt_17: -7013458713333178378
+      sprite_sheet_completa_pjt_18: 7491606129690145091
+      sprite_sheet_completa_pjt_19: -4903051328156591519
+      sprite_sheet_completa_pjt_2: 635803382542844836
+      sprite_sheet_completa_pjt_20: 8428854841732512032
+      sprite_sheet_completa_pjt_21: 5394699364986713417
+      sprite_sheet_completa_pjt_22: 785570509789831542
+      sprite_sheet_completa_pjt_23: 3751529422266026162
+      sprite_sheet_completa_pjt_24: -2671972216782945863
+      sprite_sheet_completa_pjt_25: -6179619336928379777
+      sprite_sheet_completa_pjt_26: -305530584990180526
+      sprite_sheet_completa_pjt_27: -2496005915061553661
+      sprite_sheet_completa_pjt_28: -5253417129049297555
+      sprite_sheet_completa_pjt_29: -6980624118417879930
+      sprite_sheet_completa_pjt_3: 1609577423796629195
+      sprite_sheet_completa_pjt_30: 3240958520618160891
+      sprite_sheet_completa_pjt_4: -1169399042389443635
+      sprite_sheet_completa_pjt_5: -257316616951359736
+      sprite_sheet_completa_pjt_6: 7036702785745286970
+      sprite_sheet_completa_pjt_7: -4425440296987549495
+      sprite_sheet_completa_pjt_8: -9154277965817917717
+      sprite_sheet_completa_pjt_9: -5443148911957143487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

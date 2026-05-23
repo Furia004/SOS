@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 27b79b0a655d8004fa738da9a0425b75
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -608447684201817963
+    second: Pruebitas correr-Sheet_0
+  - first:
+      213: -4984358934491775329
+    second: Pruebitas correr-Sheet_1
+  - first:
+      213: -5435857395347851412
+    second: Pruebitas correr-Sheet_2
+  - first:
+      213: -7701807281067868924
+    second: Pruebitas correr-Sheet_3
+  - first:
+      213: -1968313222167985530
+    second: Pruebitas correr-Sheet_4
+  - first:
+      213: -5157367584289235555
+    second: Pruebitas correr-Sheet_5
+  - first:
+      213: 1966058151430945954
+    second: Pruebitas correr-Sheet_6
+  - first:
+      213: 6373299541748928045
+    second: Pruebitas correr-Sheet_7
+  - first:
+      213: -3448718549546492186
+    second: Pruebitas correr-Sheet_8
+  - first:
+      213: -3282077565904166204
+    second: Pruebitas correr-Sheet_9
+  - first:
+      213: -3326254389822337366
+    second: Pruebitas correr-Sheet_10
+  - first:
+      213: 685313001936892781
+    second: Pruebitas correr-Sheet_11
+  - first:
+      213: -3336929704804344674
+    second: Pruebitas correr-Sheet_12
+  - first:
+      213: -3547803550690211348
+    second: Pruebitas correr-Sheet_13
+  - first:
+      213: 6599012518359017586
+    second: Pruebitas correr-Sheet_14
+  - first:
+      213: -2744017476174431654
+    second: Pruebitas correr-Sheet_15
+  - first:
+      213: 5360812735583868880
+    second: Pruebitas correr-Sheet_16
+  - first:
+      213: 2970272605370375420
+    second: Pruebitas correr-Sheet_17
+  - first:
+      213: 1105127468288823217
+    second: Pruebitas correr-Sheet_18
+  - first:
+      213: -5975001116790880855
+    second: Pruebitas correr-Sheet_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1150
+        width: 315
+        height: 372
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598ddbe0e0c5e87f0800000000000000
+      internalID: -608447684201817963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 2777
+        y: 382
+        width: 254
+        height: 328
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eb29415fff3dab0800000000000000
+      internalID: -4984358934491775329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 766
+        width: 310
+        height: 358
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c677c94df74ff84b0800000000000000
+      internalID: -5435857395347851412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 766
+        width: 304
+        height: 352
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dbe63751fad1590800000000000000
+      internalID: -7701807281067868924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 766
+        width: 304
+        height: 346
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68209f19d852fa4e0800000000000000
+      internalID: -1968313222167985530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 382
+        width: 250
+        height: 316
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d535ac1895d68b0800000000000000
+      internalID: -5157367584289235555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 382
+        width: 286
+        height: 322
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac7dcbd877d84b10800000000000000
+      internalID: 1966058151430945954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 400
+        width: 292
+        height: 298
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eca118a22827850800000000000000
+      internalID: 6373299541748928045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 400
+        width: 292
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee1bf350c0b320d0800000000000000
+      internalID: -3448718549546492186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 382
+        width: 286
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2e00fc7d7b372d0800000000000000
+      internalID: -3282077565904166204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 382
+        width: 262
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae4e067145c6d1d0800000000000000
+      internalID: -3326254389822337366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2422
+        y: 382
+        width: 238
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63b7685b88b28900800000000000000
+      internalID: 685313001936892781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 244
+        height: 314
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c10b00d18d0b1d0800000000000000
+      internalID: -3336929704804344674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 0
+        width: 250
+        height: 320
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce98d3cb77ba3cec0800000000000000
+      internalID: -3547803550690211348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 16
+        width: 298
+        height: 298
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27825212ce6649b50800000000000000
+      internalID: 6599012518359017586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 16
+        width: 322
+        height: 298
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ab823d4aa4be9d0800000000000000
+      internalID: -2744017476174431654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 0
+        width: 298
+        height: 308
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7dddbb7ce656a40800000000000000
+      internalID: 5360812735583868880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 0
+        width: 250
+        height: 308
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcdc298237883920800000000000000
+      internalID: 2970272605370375420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 0
+        width: 244
+        height: 308
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfc1e2c393365f00800000000000000
+      internalID: 1105127468288823217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pruebitas correr-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2782
+        y: 0
+        width: 244
+        height: 314
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a50e152428841da0800000000000000
+      internalID: -5975001116790880855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8a8119096b0c2b54ca038365e8894451
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pruebitas correr-Sheet_0: -608447684201817963
+      Pruebitas correr-Sheet_1: -4984358934491775329
+      Pruebitas correr-Sheet_10: -3326254389822337366
+      Pruebitas correr-Sheet_11: 685313001936892781
+      Pruebitas correr-Sheet_12: -3336929704804344674
+      Pruebitas correr-Sheet_13: -3547803550690211348
+      Pruebitas correr-Sheet_14: 6599012518359017586
+      Pruebitas correr-Sheet_15: -2744017476174431654
+      Pruebitas correr-Sheet_16: 5360812735583868880
+      Pruebitas correr-Sheet_17: 2970272605370375420
+      Pruebitas correr-Sheet_18: 1105127468288823217
+      Pruebitas correr-Sheet_19: -5975001116790880855
+      Pruebitas correr-Sheet_2: -5435857395347851412
+      Pruebitas correr-Sheet_3: -7701807281067868924
+      Pruebitas correr-Sheet_4: -1968313222167985530
+      Pruebitas correr-Sheet_5: -5157367584289235555
+      Pruebitas correr-Sheet_6: 1966058151430945954
+      Pruebitas correr-Sheet_7: 6373299541748928045
+      Pruebitas correr-Sheet_8: -3448718549546492186
+      Pruebitas correr-Sheet_9: -3282077565904166204
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

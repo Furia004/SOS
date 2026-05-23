@@ -1,0 +1,1021 @@
+fileFormatVersion: 2
+guid: a00f31c7692402c4ca62da8203713d62
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8410340717578628922
+    second: Escenario_0
+  - first:
+      213: -2287387070785329457
+    second: Escenario_1
+  - first:
+      213: 2691942787279535779
+    second: Escenario_2
+  - first:
+      213: -1305353396912659229
+    second: Escenario_3
+  - first:
+      213: -3704217290752878392
+    second: Escenario_4
+  - first:
+      213: 9173851097897114584
+    second: Escenario_5
+  - first:
+      213: -7535306028114284534
+    second: Escenario_6
+  - first:
+      213: 8925360836147461087
+    second: Escenario_7
+  - first:
+      213: 1963852556468867804
+    second: Escenario_8
+  - first:
+      213: 1151814357055333420
+    second: Escenario_9
+  - first:
+      213: 4643421963486823984
+    second: Escenario_10
+  - first:
+      213: -1233528983760812060
+    second: Escenario_11
+  - first:
+      213: -8584911087311798788
+    second: Escenario_12
+  - first:
+      213: -8940255133169566449
+    second: Escenario_13
+  - first:
+      213: 4275274898883850306
+    second: Escenario_14
+  - first:
+      213: 6602838493669282703
+    second: Escenario_15
+  - first:
+      213: -4691810022233071688
+    second: Escenario_16
+  - first:
+      213: -5265398680124056645
+    second: Escenario_17
+  - first:
+      213: 8447898727005528767
+    second: Escenario_18
+  - first:
+      213: 359725743860725565
+    second: Escenario_19
+  - first:
+      213: -7321964696045563916
+    second: Escenario_20
+  - first:
+      213: 5043737963970411464
+    second: Escenario_21
+  - first:
+      213: -6962844843336034594
+    second: Escenario_22
+  - first:
+      213: 1229830429139090275
+    second: Escenario_23
+  - first:
+      213: 8935165527565601227
+    second: Escenario_24
+  - first:
+      213: -6408628257290411257
+    second: Escenario_25
+  - first:
+      213: 88651500736351046
+    second: Escenario_26
+  - first:
+      213: -7194268518823485604
+    second: Escenario_27
+  - first:
+      213: -6096896591228245715
+    second: Escenario_28
+  - first:
+      213: 896008612970631893
+    second: Escenario_29
+  - first:
+      213: 6910862420761325871
+    second: Escenario_30
+  - first:
+      213: 3044963585815236109
+    second: Escenario_31
+  - first:
+      213: 5289883159768750358
+    second: Escenario_32
+  - first:
+      213: 5701019189332941111
+    second: Escenario_33
+  - first:
+      213: -611527261872734789
+    second: Escenario_34
+  - first:
+      213: -5575922261284088858
+    second: Escenario_35
+  - first:
+      213: -1494275165355902926
+    second: Escenario_36
+  - first:
+      213: 5685962047788292799
+    second: Escenario_37
+  - first:
+      213: -5849002159357681416
+    second: Escenario_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Escenario_0
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0d8b06da7784b80800000000000000
+      internalID: -8410340717578628922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_1
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6e40604919140e0800000000000000
+      internalID: -2287387070785329457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_2
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aeb877d3b3bb5520800000000000000
+      internalID: 2691942787279535779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_3
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4eba6600472ede0800000000000000
+      internalID: -1305353396912659229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_4
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 3999
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c890d5fff9f79cc0800000000000000
+      internalID: -3704217290752878392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3039
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db1c78e7f0105f70800000000000000
+      internalID: 9173851097897114584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_6
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 3039
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00736857173d6790800000000000000
+      internalID: -7535306028114284534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_7
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 3039
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbb0c254604ddb70800000000000000
+      internalID: 8925360836147461087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_8
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 3039
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2d193ce71014b10800000000000000
+      internalID: 1963852556468867804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_9
+      rect:
+        serializedVersion: 2
+        x: 4199
+        y: 3779
+        width: 402
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c246a7f1e011cff00800000000000000
+      internalID: 1151814357055333420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_10
+      rect:
+        serializedVersion: 2
+        x: 4099
+        y: 3699
+        width: 602
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03601e38cafb07040800000000000000
+      internalID: 4643421963486823984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_11
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 3619
+        width: 802
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7c9cebcef91eee0800000000000000
+      internalID: -1233528983760812060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_12
+      rect:
+        serializedVersion: 2
+        x: 4159
+        y: 3359
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdb774d9d44cd880800000000000000
+      internalID: -8584911087311798788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_13
+      rect:
+        serializedVersion: 2
+        x: 4489
+        y: 3369
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0db01ae255dde380800000000000000
+      internalID: -8940255133169566449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_14
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 3031
+        width: 162
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240bd118ed3d45b30800000000000000
+      internalID: 4275274898883850306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_16
+      rect:
+        serializedVersion: 2
+        x: 4319
+        y: 3032
+        width: 162
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf1e2f94a753eeb0800000000000000
+      internalID: -4691810022233071688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_18
+      rect:
+        serializedVersion: 2
+        x: 4639
+        y: 3031
+        width: 162
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2a3a12227fc3570800000000000000
+      internalID: 8447898727005528767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_20
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffc04207e7236a90800000000000000
+      internalID: -7321964696045563916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_21
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbbb9294f4fef540800000000000000
+      internalID: 5043737963970411464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_22
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed69bc671810f5f90800000000000000
+      internalID: -6962844843336034594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_23
+      rect:
+        serializedVersion: 2
+        x: 3039
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b3dc6624c311110800000000000000
+      internalID: 1229830429139090275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_24
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 2079
+        width: 802
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc90ddfe4b5100c70800000000000000
+      internalID: 8935165527565601227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_25
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1119
+        width: 92
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703acaaed8aff07a0800000000000000
+      internalID: -6408628257290411257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_26
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1119
+        width: 182
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b023af114fa3100800000000000000
+      internalID: 88651500736351046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_27
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1119
+        width: 302
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f10c426e2d82c90800000000000000
+      internalID: -7194268518823485604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_28
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1119
+        width: 342
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29ec8f5ad8736ba0800000000000000
+      internalID: -6096896591228245715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_29
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1119
+        width: 162
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d21ec316134f6c00800000000000000
+      internalID: 896008612970631893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_30
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 1199
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f213311a1c058ef50800000000000000
+      internalID: 6910862420761325871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_31
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 1199
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e44869f32e14a20800000000000000
+      internalID: 3044963585815236109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_32
+      rect:
+        serializedVersion: 2
+        x: 4079
+        y: 1199
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6195651f4b0796940800000000000000
+      internalID: 5289883159768750358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_35
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 159
+        width: 162
+        height: 802
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e318f0fe385e92b0800000000000000
+      internalID: -5575922261284088858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_36
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 239
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238f54477a4434be0800000000000000
+      internalID: -1494275165355902926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_37
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 239
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba16c06b5898ee40800000000000000
+      internalID: 5685962047788292799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario_38
+      rect:
+        serializedVersion: 2
+        x: 4079
+        y: 239
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f02ef0868b24dea0800000000000000
+      internalID: -5849002159357681416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 47c02be6d7eff3244860525a08e9b8f7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Escenario_0: -8410340717578628922
+      Escenario_1: -2287387070785329457
+      Escenario_10: 4643421963486823984
+      Escenario_11: -1233528983760812060
+      Escenario_12: -8584911087311798788
+      Escenario_13: -8940255133169566449
+      Escenario_14: 4275274898883850306
+      Escenario_15: 6602838493669282703
+      Escenario_16: -4691810022233071688
+      Escenario_17: -5265398680124056645
+      Escenario_18: 8447898727005528767
+      Escenario_19: 359725743860725565
+      Escenario_2: 2691942787279535779
+      Escenario_20: -7321964696045563916
+      Escenario_21: 5043737963970411464
+      Escenario_22: -6962844843336034594
+      Escenario_23: 1229830429139090275
+      Escenario_24: 8935165527565601227
+      Escenario_25: -6408628257290411257
+      Escenario_26: 88651500736351046
+      Escenario_27: -7194268518823485604
+      Escenario_28: -6096896591228245715
+      Escenario_29: 896008612970631893
+      Escenario_3: -1305353396912659229
+      Escenario_30: 6910862420761325871
+      Escenario_31: 3044963585815236109
+      Escenario_32: 5289883159768750358
+      Escenario_33: 5701019189332941111
+      Escenario_34: -611527261872734789
+      Escenario_35: -5575922261284088858
+      Escenario_36: -1494275165355902926
+      Escenario_37: 5685962047788292799
+      Escenario_38: -5849002159357681416
+      Escenario_4: -3704217290752878392
+      Escenario_5: 9173851097897114584
+      Escenario_6: -7535306028114284534
+      Escenario_7: 8925360836147461087
+      Escenario_8: 1963852556468867804
+      Escenario_9: 1151814357055333420
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
